@@ -1,13 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://bifl2ftvqca7c"]
+[gd_scene format=3 uid="uid://bifl2ftvqca7c"]
 
 [ext_resource type="Script" uid="uid://y68llvn6mwlj" path="res://utilities/job_scheduler/job_scheduler_example.gd" id="1_dyov7"]
 
-[node name="JobSchedulerExample" type="Node"]
+[node name="JobSchedulerExample" type="Node" unique_id=1211697194]
 script = ExtResource("1_dyov7")
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1773417900]
 
-[node name="PanelContainer" type="PanelContainer" parent="UI"]
+[node name="PanelContainer" type="PanelContainer" parent="UI" unique_id=1812847385]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -22,39 +22,39 @@ grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="MarginContainer" type="MarginContainer" parent="UI/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="UI/PanelContainer" unique_id=1237156247]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 theme_override_constants/margin_right = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="UI/PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/PanelContainer/MarginContainer" unique_id=284625219]
 layout_mode = 2
 
-[node name="LabelPendingJobs" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="LabelPendingJobs" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=260734246]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Pending jobs: #"
 
-[node name="LabelPendingJobsHigh" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="LabelPendingJobsHigh" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=750937508]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "High priority: #"
 
-[node name="LabelPendingJobsNormal" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="LabelPendingJobsNormal" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1004731092]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Normal priority: #"
 
-[node name="LabelPendingJobsLow" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="LabelPendingJobsLow" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=1346782468]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Low priority: #"
 
-[node name="LabelInfoText" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="LabelInfoText" type="Label" parent="UI/PanelContainer/MarginContainer/VBoxContainer" unique_id=2004275388]
 layout_mode = 2
 size_flags_horizontal = 0
 text = "This is the JobScheduler example scene. Each time you
